@@ -12,5 +12,6 @@ A simple Python application that processes student records from a CSV file.
 - Displays a performance summary.
 
 ## Files
-- student_app.ipynb: Python application.
+- student_app.py: Python script version of the application.
+- student_app.ipynb: Interactive Jupyter Notebook version.
 - student_data.csv: Sample student dataset.
